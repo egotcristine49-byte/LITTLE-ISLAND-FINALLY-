@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little Island</title>
+<meta name="description" content="A tiny, calm pixel-art island you can wander around. Collect shells, skip stones, chat with the locals.">
+<meta name="theme-color" content="#2cb4d4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas><div id="cnt"></div><div id="msg"></div>
+<div id="ov"><div class="card"><b>LITTLE ISLAND</b>
+<div id="pm" class="pn"><button id="bs">Start</button><button id="bc">Create</button><button id="bl">Continue</button></div>
+<div id="pc" class="pn" hidden><input id="cn" placeholder="name" maxlength="16" autocomplete="off"><input id="cp" type="password" placeholder="password" maxlength="32" autocomplete="new-password"><button id="bcc">Create profile</button><button class="bk">Back</button></div>
+<div id="pl" class="pn" hidden><input id="ln" placeholder="name" maxlength="16" autocomplete="off"><input id="lp" type="password" placeholder="password" maxlength="32" autocomplete="current-password"><button id="bll">Continue</button><button class="bk">Back</button></div>
+<p id="err"></p></div></div>
+<button id="mb">menu</button><div id="joy"><i></i></div><button id="act">E</button>
+<noscript>Little Island needs JavaScript to run.</noscript>
+<script src="js/game.js"></script>
+</body>
+</html>
